@@ -3,6 +3,27 @@
   "generated_at": "2026-11-28T12:00:00Z",
   "items": [
     {
+      "version": "v1.6.35",
+      "notes": "v1.6.35：离开小智页广播静默修复 + 台名角标（29-lineage，串口日志定位）。\n1. 修复：切出小智页后台广播对已销毁会话硬写5秒才保护重连（黑窗≈9秒，日志 radio speaker write failed:-1 x18 实锤）；现离开瞬间主动收段重建独立会话，黑窗缩至 ~3 秒（1s重连+2s预灌，物理下限内）。\n2. 新增：状态栏台名角标（主屏与工作台页 x=142），仅真实出声时显示，停播即隐，换台文字即时更新。\n3. 五台/双击切台/断电记忆/抗抖缓存延续 v1.6.34。\n烧录：app@0x20000（保留配网）；或等设备 OTA 自动升级。",
+      "published_at": "2026-11-28T06:08:21Z",
+      "assets": [
+        {
+          "name": "weather_clock_v1.6.35.bin",
+          "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.35/weather_clock_v1.6.35.bin",
+          "size": 6363344,
+          "sha256": "180f87f469991a28df38383c5f5ba1ae35be4324608b420e853a04ed814c3eda",
+          "role": "app"
+        },
+        {
+          "name": "weather_clock_v1.6.35_merged.bin",
+          "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.35/weather_clock_v1.6.35_merged.bin",
+          "size": 16509951,
+          "sha256": "7968fea8e6e1d8d4cf54dfeb7685cfa0520ee8a2f3cad363717e2ea7d2ea6f74",
+          "role": "merged"
+        }
+      ]
+    },
+    {
       "version": "v1.6.34",
       "notes": "v1.6.34：五台广播 + 抗抖缓存（基于 v1.6.29 流畅度定版线；主人 11/28 实测裁决——30 线不如 29，正式版回 29 基线修订）。\n1. 电台扩充：北京新闻339/交通336/音乐332/文艺333/城市345 五个蜻蜓直播台；语音说台名直达，播放中双击 KEY 顺序切台；断电记忆。\n2. 广播抗抖：蓄水池 64K、稳态水位 16K(≈2s)、socket 16K；起播预灌不变。\n3. 不含 v1.6.30 生命周期重构（真机裁决剔除）。烧录：app@0x20000 单文件保留配网。",
       "published_at": "2026-11-28T20:40:00Z",
