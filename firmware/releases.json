@@ -1,7 +1,28 @@
 {
   "source": "https://github.com/summitdoudou/ESP32-S3-RLCD-4.2/releases",
-  "generated_at": "2026-11-18T12:39:19Z",
+  "generated_at": "2026-11-28T12:00:00Z",
   "items": [
+    {
+      "version": "v1.6.33",
+      "notes": "v1.6.33：五台广播 + 抗抖缓存扩大（主人 11/28 拍板，基于 v1.6.30 线）。\n1. 电台扩充：北京新闻339/交通336/音乐332/文艺333/城市345 五个蜻蜓直播台（全部实测出流）；小智语音直接说台名即可（\"播放交通广播\"），广播播放中双击 KEY 顺序切台；上次收听的台断电记忆。\n2. 广播抗抖：压缩蓄水池 32K→64K、稳态水位 8K→16K（抖动缓冲 0.8s→2.0s）、socket 缓冲 8K→16K；起播预灌不变，秒开体验保留。\n3. 修复版本双源：APP_VERSION 与工程版本同步（此前设备上报可能滞后一版）。\n烧录：app 分区 0x20000 单文件即可（保留 Wi-Fi/配网）；merged 仅恢复出厂用。",
+      "published_at": "2026-11-28T12:00:00Z",
+      "assets": [
+        {
+          "name": "weather_clock_v1.6.33.bin",
+          "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.33/weather_clock_v1.6.33.bin",
+          "size": 6364128,
+          "sha256": "b640f21a24f0163c910d684eb748044ed841f8cf949cfdbb1370fe907b867265",
+          "role": "app"
+        },
+        {
+          "name": "weather_clock_v1.6.33_merged.bin",
+          "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.33/weather_clock_v1.6.33_merged.bin",
+          "size": 16509951,
+          "sha256": "d9fa8ca80ab56079b9c7da72dc6a876d5aa4d425b30e8e71b71d35850af1e23b",
+          "role": "merged"
+        }
+      ]
+    },
     {
       "version": "v1.6.32",
       "notes": "v1.6.32：共 2 项更新（屏幕刷新提速、后台广播省电）。\n1. 屏幕刷新重写：像素地址改纯算术计算并打包写屏，全屏刷新的内存访问量降约 8 倍，页面切换/图片页/开机动画更流畅；同时回收 360KB 显示缓存内存。新路径与旧路径经逐字节黄金图测试全等验证。\n2. 广播省电收窄：Wi-Fi 高性能态只在真实拉流时开启，暂停、让位小智、弱网重连等待期间恢复正常省电模式，待机与后台广播更省电。\n完整说明见源码仓库同版本 Release。",
