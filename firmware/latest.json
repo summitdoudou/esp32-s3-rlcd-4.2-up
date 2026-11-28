@@ -1,7 +1,7 @@
 {
-  "version": "v1.6.30",
-  "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.30/weather_clock_v1.6.30.bin",
-  "sha256": "28e173fc6db63293dc074f485d688e8ff4e7a0cb7cb95bd0c2813e7bc7fa1a28",
-  "size": 6361488,
-  "notes": "回退发布通道（11/28 主人点名）：当前正式版=v1.6.30（广播启停持锁握手+AI语音不强杀播放任务）。v1.6.31/32 资产仍在列表可选手动刷。"
+  "version": "v1.6.33",
+  "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/releases/v1.6.33/weather_clock_v1.6.33.bin",
+  "sha256": "b640f21a24f0163c910d684eb748044ed841f8cf949cfdbb1370fe907b867265",
+  "size": 6364128,
+  "notes": "v1.6.33：五台广播 + 抗抖缓存扩大（主人 11/28 拍板，基于 v1.6.30 线）。\n1. 电台扩充：北京新闻339/交通336/音乐332/文艺333/城市345 五个蜻蜓直播台（全部实测出流）；小智语音直接说台名即可（\"播放交通广播\"），广播播放中双击 KEY 顺序切台；上次收听的台断电记忆。\n2. 广播抗抖：压缩蓄水池 32K→64K、稳态水位 8K→16K（抖动缓冲 0.8s→2.0s）、socket 缓冲 8K→16K；起播预灌不变，秒开体验保留。\n3. 修复版本双源：APP_VERSION 与工程版本同步（此前设备上报可能滞后一版）。\n烧录：app 分区 0x20000 单文件即可（保留 Wi-Fi/配网）；merged 仅恢复出厂用。"
 }
