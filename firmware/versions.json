@@ -1,5 +1,12 @@
 [
   {
+    "version": "v1.6.34",
+    "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/weather_clock_v1.6.34.bin",
+    "sha256": "0085cdd0bceb13c345343abe0d69a6fca68f82da6f890a57ff605c279a28e1ce",
+    "size": 6362528,
+    "notes": "v1.6.34：五台广播 + 抗抖缓存（基于 v1.6.29 流畅度定版线；主人 11/28 实测裁决——30 线不如 29，正式版回 29 基线修订）。\n1. 电台扩充：北京新闻339/交通336/音乐332/文艺333/城市345 五个蜻蜓直播台；语音说台名直达，播放中双击 KEY 顺序切台；断电记忆。\n2. 广播抗抖：蓄水池 64K、稳态水位 16K(≈2s)、socket 16K；起播预灌不变。\n3. 不含 v1.6.30 生命周期重构（真机裁决剔除）。烧录：app@0x20000 单文件保留配网。"
+  },
+  {
     "version": "v1.6.33",
     "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/weather_clock_v1.6.33.bin",
     "sha256": "b640f21a24f0163c910d684eb748044ed841f8cf949cfdbb1370fe907b867265",
