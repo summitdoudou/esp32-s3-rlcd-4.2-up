@@ -1,5 +1,12 @@
 [
   {
+    "version": "v1.6.35",
+    "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/weather_clock_v1.6.35.bin",
+    "sha256": "180f87f469991a28df38383c5f5ba1ae35be4324608b420e853a04ed814c3eda",
+    "size": 6363344,
+    "notes": "v1.6.35：离开小智页广播静默修复 + 台名角标（29-lineage，串口日志定位）。\n1. 修复：切出小智页后台广播对已销毁会话硬写5秒才保护重连（黑窗≈9秒，日志 radio speaker write failed:-1 x18 实锤）；现离开瞬间主动收段重建独立会话，黑窗缩至 ~3 秒（1s重连+2s预灌，物理下限内）。\n2. 新增：状态栏台名角标（主屏与工作台页 x=142），仅真实出声时显示，停播即隐，换台文字即时更新。\n3. 五台/双击切台/断电记忆/抗抖缓存延续 v1.6.34。\n烧录：app@0x20000（保留配网）；或等设备 OTA 自动升级。"
+  },
+  {
     "version": "v1.6.34",
     "url": "https://summitdoudou.github.io/esp32-s3-rlcd-4.2-up/firmware/weather_clock_v1.6.34.bin",
     "sha256": "0085cdd0bceb13c345343abe0d69a6fca68f82da6f890a57ff605c279a28e1ce",
